@@ -1,0 +1,190 @@
+{
+  "finance": {
+    "netAsset": 126500,
+    "totalAsset": 144800,
+    "targetAsset": 200000,
+    "accounts": [
+      {
+        "id": 1,
+        "name": "现金钱包",
+        "balance": 3200,
+        "type": "wallet",
+        "color": "blue"
+      },
+      {
+        "id": 2,
+        "name": "招商银行",
+        "balance": 45800,
+        "type": "credit-card",
+        "color": "emerald"
+      },
+      {
+        "id": 3,
+        "name": "蚂蚁财富",
+        "balance": 82500,
+        "type": "landmark",
+        "color": "orange"
+      },
+      {
+        "id": 1770476416815,
+        "name": "纳斯达克",
+        "balance": 0,
+        "category": "investment",
+        "type": "target",
+        "color": "indigo",
+        "target": 10000,
+        "icon": "📈"
+      },
+      {
+        "id": 1770476491129,
+        "name": "2000",
+        "balance": 2000,
+        "category": "cash",
+        "type": "wallet",
+        "color": "indigo",
+        "icon": "💰"
+      }
+    ],
+    "transactions": [
+      {
+        "id": 1,
+        "title": "Apple Store",
+        "date": "今天 14:30",
+        "amount": -299,
+        "type": "expense",
+        "icon": "🍎"
+      },
+      {
+        "id": 2,
+        "title": "工资收入",
+        "date": "昨天 09:00",
+        "amount": 15000,
+        "type": "income",
+        "icon": "💰"
+      },
+      {
+        "id": 3,
+        "title": "星巴克",
+        "date": "昨天 08:30",
+        "amount": -32,
+        "type": "expense",
+        "icon": "☕️"
+      },
+      {
+        "id": 4,
+        "title": "基金收益",
+        "date": "周一 15:00",
+        "amount": 450.2,
+        "type": "income",
+        "icon": "📈"
+      }
+    ],
+    "savingsPlans": [
+      {
+        "id": 1,
+        "name": "购车基金",
+        "current": 85000,
+        "target": 150000,
+        "color": "indigo",
+        "icon": "🚗"
+      },
+      {
+        "id": 2,
+        "name": "日本旅行",
+        "current": 12000,
+        "target": 20000,
+        "color": "rose",
+        "icon": "🌸"
+      },
+      {
+        "id": 3,
+        "name": "MacBook Pro",
+        "current": 18000,
+        "target": 25000,
+        "color": "slate",
+        "icon": "💻"
+      }
+    ]
+  },
+  "todos": [
+    {
+      "id": "1",
+      "text": "复盘季度目标与关键结果",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "text": "健身房：腿部力量训练",
+      "completed": true
+    },
+    {
+      "id": "3",
+      "text": "阅读30分钟：哲学思考",
+      "completed": false
+    }
+  ],
+  "habits": {
+    "completed": {
+      "1-0": true,
+      "1-1": true,
+      "1-2": false,
+      "2-0": true,
+      "2-1": true,
+      "2-2": true,
+      "3-0": false,
+      "3-1": true,
+      "3-3": true
+    }
+  },
+  "goals": {
+    "quarter": "2026年 2月",
+    "mainGoal": "SaaS 产品发布",
+    "progress": 75,
+    "keyResults": [
+      {
+        "id": 1,
+        "name": "设计系统",
+        "status": "completed",
+        "color": "emerald"
+      },
+      {
+        "id": 2,
+        "name": "API 集成",
+        "status": "in_progress",
+        "color": "amber"
+      }
+    ]
+  },
+  "events": [
+    {
+      "day": 2,
+      "title": "SaaS 发布会",
+      "color": "bg-indigo-500",
+      "time": "10:00"
+    },
+    {
+      "day": 5,
+      "title": "设计评审",
+      "color": "bg-emerald-500",
+      "time": "14:00"
+    },
+    {
+      "day": 12,
+      "title": "客户会议",
+      "color": "bg-orange-500",
+      "time": "11:30"
+    },
+    {
+      "day": 15,
+      "title": "季度规划",
+      "color": "bg-rose-500",
+      "time": "09:00"
+    },
+    {
+      "day": 24,
+      "title": "团队团建",
+      "color": "bg-blue-500",
+      "time": "全天"
+    }
+  ]
+}
